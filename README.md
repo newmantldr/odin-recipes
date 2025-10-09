@@ -1,1 +1,2 @@
 # odin-recipes
+Exercise to practice linking between pages and using the learned skills of basic html needed to get started on web design. 3 recipe pages are made that all link to homepage with a homepage that links out to the recipes. Some fun things that could be changed later for fun would be a visual appealing home page and links between recipes as "suggestions."
